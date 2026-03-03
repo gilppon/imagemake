@@ -1,0 +1,8 @@
+{
+  "name": "クリエイター・スタジオ [V.2.0]",
+  "description": "YouTubeクリエイターのための総合ウェブアプリケーション。AIを活用した画像・動画・プロンプト・音声生成ツールを提供します。",
+  "requestFramePermissions": [
+    "microphone",
+    "display-capture"
+  ]
+}
